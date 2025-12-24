@@ -81,7 +81,7 @@ export default function MarketTable({ data }: { data: Coin[] }) {
                   <span className="text-muted-foreground">{coin.symbol}</span>
                 </div>
               </TableCell>
-              <TableCell className="font-mono">${coin.price.toLocaleString()}</TableCell>
+              <TableCell className="font-mono">${coin.price.toLocaleString('en-US')}</TableCell>
               <TableCell
                 className={cn(
                   'font-mono',
@@ -91,7 +91,7 @@ export default function MarketTable({ data }: { data: Coin[] }) {
                 {coin.change24h.toFixed(1)}%
               </TableCell>
               <TableCell className="font-mono">
-                ${coin.marketCap.toLocaleString()}
+                ${coin.marketCap.toLocaleString('en-US')}
               </TableCell>
             </TableRow>
           ))}
