@@ -13,6 +13,7 @@ import {
 import { cn } from '@/lib/utils';
 import { ArrowDown, ArrowUp, ChevronsUpDown } from 'lucide-react';
 import { Button } from '../ui/button';
+import { Card } from '@/components/ui/card';
 
 type SortKey = keyof Coin;
 type SortDirection = 'asc' | 'desc';
