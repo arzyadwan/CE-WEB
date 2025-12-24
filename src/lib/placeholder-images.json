@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "Ethereum logo shining with a futuristic city background",
+      "imageUrl": "https://images.unsplash.com/photo-1627443224831-a4606c7961dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxldGhlcmV1bSUyMGNpdHl8ZW58MHx8fHwxNzY2NTgwNjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ethereum city"
+    },
+    {
+      "id": "2",
+      "description": "Abstract network of connected nodes representing decentralized social media",
+      "imageUrl": "https://images.unsplash.com/photo-1664526936810-ec0856d31b92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxkZWNlbnRyYWxpemVkJTIwbmV0d29ya3xlbnwwfHx8fDE3NjY1ODA2Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "decentralized network"
+    },
+    {
+      "id": "3",
+      "description": "Solana logo with a vibrant, fast-moving background",
+      "imageUrl": "https://images.unsplash.com/photo-1746470320824-6491a582096d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzb2xhbmElMjBhYnN0cmFjdHxlbnwwfHx8fDE3NjY1ODA2Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "solana abstract"
+    },
+    {
+      "id": "4",
+      "description": "Diagram showing different layers of blockchain technology",
+      "imageUrl": "https://images.unsplash.com/photo-1728739529355-31dcaefd82b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmxvY2tjaGFpbiUyMGxheWVyc3xlbnwwfHx8fDE3NjY1ODA2Njd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blockchain layers"
+    },
+    {
+      "id": "5",
+      "description": "Digital farm with crypto coins growing like plants",
+      "imageUrl": "https://images.unsplash.com/photo-1653080033643-afc5348f5657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjcnlwdG8lMjBmYXJtaW5nfGVufDB8fHx8MTc2NjU4MDY2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crypto farming"
+    },
+    {
+      "id": "6",
+      "description": "Futuristic gamer with VR headset interacting with NFT items",
+      "imageUrl": "https://images.unsplash.com/photo-1660905419327-9ef1573426ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxuZnQlMjBnYW1pbmd8ZW58MHx8fHwxNzY2NTgwNjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nft gaming"
+    },
+    {
+      "id": "7",
+      "description": "A digital coin with a government building emblem on it",
+      "imageUrl": "https://images.unsplash.com/photo-1605792657660-596af9009e82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkaWdpdGFsJTIwY3VycmVuY3l8ZW58MHx8fHwxNzY2NTgwNjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital currency"
+    },
+    {
+      "id": "8",
+      "description": "A person wearing VR goggles looking at a vast digital world",
+      "imageUrl": "https://images.unsplash.com/photo-1644846062686-0249e6b36001?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWV0YXZlcnNlJTIwd29ybGR8ZW58MHx8fHwxNzY2NTgwNjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "metaverse world"
+    },
+    {
+      "id": "9",
+      "description": "A physical vault with digital crypto symbols on it",
+      "imageUrl": "https://images.unsplash.com/photo-1635840418908-772c54d7931f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjcnlwdG8lMjBzZWN1cml0eXxlbnwwfHx8fDE3NjY1ODA2NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crypto security"
+    }
+  ]
 }
